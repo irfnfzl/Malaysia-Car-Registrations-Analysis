@@ -24,4 +24,4 @@ An end-to-end data analytics portfolio project analyzing **715,879 vehicle regis
 * `sql/01_clean_cars_view.sql` — Data cleaning & feature engineering view.
 * `sql/02_market_share_and_ev_trends.sql` — Analytical queries using CTEs & Window Functions.
 * `dashboard_preview.png` — Screenshot of the Looker Studio executive report.
-* **Live Dashboard:** `[(https://datastudio.google.com/reporting/c453adb9-1b2a-4e24-a467-4e3c81aea847)]`
+* **Live Dashboard:** `[[https://datastudio.google.com/reporting/c453adb9-1b2a-4e24-a467-4e3c81aea847]]`
